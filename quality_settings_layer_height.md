@@ -1,0 +1,1 @@
+Layer height defines the vertical thickness of each printed layer, playing a crucial role in both print quality and printing speed.
